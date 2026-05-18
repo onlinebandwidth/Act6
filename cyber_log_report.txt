@@ -1,0 +1,51 @@
+
+===== CYBER THREAT LOG REPORT =====
+Name: SORIANO
+Handle: online bandwidth
+Start Time: 2026-05-18 23:12:46.018636
+End Time: 2026-05-18 23:13:42.471771
+Duration (minutes): 0.94
+Score: 6/10
+Rating: INTERMEDIATE
+---- Threat Logs ----
+Threat: Proxy Web Exploit
+ALERT: Failed login attempt detected from 192.168.1.44 on port
+WARNING: Multiple authentication failures for service
+-------------------
+Threat: HTTPS Web Exploit
+ALERT: Possible brute force attempt detected
+ALERT: Possible brute force attempt detected
+-------------------
+Threat: FTP Credential Sniffing
+ALERT: Failed login attempt detected from 192.168.1.141 on port
+ALERT: Failed login attempt detected from 192.168.1.12 on port
+-------------------
+Threat: POP3 Credential Sniffing
+NOTICE: Suspicious traffic pattern detected targeting port 
+CRITICAL: Ransomware activity suspected via
+-------------------
+Threat: DNS Amplification DDoS
+ALERT: Failed login attempt detected from 192.168.1.235 on port
+NOTICE: Suspicious traffic pattern detected targeting port 
+-------------------
+Threat: MySQL Data Theft
+NOTICE: Suspicious traffic pattern detected targeting port 
+ALERT: Possible brute force attempt detected
+-------------------
+Threat: Telnet Credential Theft
+ALERT: Failed login attempt detected from 192.168.1.209 on port
+NOTICE: Suspicious traffic pattern detected targeting port 
+-------------------
+Threat: SMTP Phishing Campaign
+ALERT: Failed login attempt detected from 192.168.1.179 on port
+ALERT: Possible brute force attempt detected
+-------------------
+Threat: RDP Brute Force Attack
+ALERT: Failed login attempt detected from 192.168.1.169 on port
+NOTICE: Suspicious traffic pattern detected targeting port 
+-------------------
+Threat: HTTP Web Exploit
+ALERT: Possible brute force attempt detected
+WARNING: Multiple authentication failures for service
+-------------------
+===================================
